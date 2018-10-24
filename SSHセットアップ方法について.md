@@ -25,7 +25,8 @@ configファイルをテキストエディタで編集し、sshフォルダに�
 　`IdentityFile 『秘密鍵のPATH指定』`  
   
 #### SSHの設定 ～サーバー編～
-1. 作成中
+1. authorized_keysの作成を行い、クライアントでコピーした公開鍵を張り付ける。
 
+以上
 
 参考：[ssh-keygenの作成方法 -Linuxコマンド](https://webkaru.net/linux/ssh-keygen-command/)
