@@ -7,7 +7,7 @@
 1. 認証用の鍵を生成してください。  
 `$ ssh-keygen  `  
 `Generating public/private rsa key pair.`  
-`Enter file in which to save the key (/home/Username/.ssh/id_rsa):` ← Enter or 作成したいフォルダーの指定をします。   
+`Enter file in which to save the key (/home/Username/.ssh/id_rsa):` ← Enter
 `reated directory '/home/Username/.ssh'. ` ← Enter    
 `Enter passphrase (empty for no passphrase): ` ← Enter   
 `Enter same passphrase again: ` ←  Enter  
