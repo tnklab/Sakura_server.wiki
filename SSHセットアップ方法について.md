@@ -26,7 +26,12 @@ configファイルをテキストエディタで編集し、sshフォルダに�
   
 #### SSHの設定 ～サーバー編～
 1. authorized_keysの作成を行い、クライアントでコピーした公開鍵を張り付ける。
+`mkdir .ssh`  
+`  `  
+2. SSHサーバー設定を行う。
+``
 
 以上
 
-参考：[ssh-keygenの作成方法 -Linuxコマンド](https://webkaru.net/linux/ssh-keygen-command/)
+参考：[ssh-keygenの作成方法 -Linuxコマンド](https://webkaru.net/linux/ssh-keygen-command/)  
+参考：[sshサーバーの設定 -AdminWeb](https://webkaru.net/linux/ssh-keygen-command/)  
