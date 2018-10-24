@@ -14,9 +14,12 @@
 `Your identification has been saved in /home/Username/.ssh/id_rsa.  `    
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `    
   
-参考：[ssh-keygenの作成方法 -Linuxコマンド](https://webkaru.net/linux/ssh-keygen-command/)
-
 2. 公開鍵をコピーする。
 `cat id_rsa.pub`
 表示されるのでそれすべてをコピーしましょう。
 
+#### SSHの設定 ～サーバー編～
+1. 作成中
+
+
+参考：[ssh-keygenの作成方法 -Linuxコマンド](https://webkaru.net/linux/ssh-keygen-command/)
