@@ -12,8 +12,8 @@
 `Your identification has been saved in /home/Username/.ssh/id_rsa.  `    
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `    
   
-2. 公開鍵をコピーする。
-`cat id_rsa.pub`
+2. 公開鍵をコピーする。  
+`cat id_rsa.pub`  
 表示されるのでそれすべてをコピーしましょう。
 
 3. configファイルの作成  
