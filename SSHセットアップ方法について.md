@@ -21,7 +21,7 @@
 configファイルをテキストエディタで編集し、sshフォルダに保存しましょう。  
 `Host 【接続名】`  
 　`Hostname 『ホスト先のIPアドレス』`  
-　`User` 『ホスト先のUser名』`  
+　`User 『ホスト先のUser名』`  
 　`IdentityFile 『秘密鍵のPATH指定』`  
   
 #### SSHの設定 ～サーバー編～
