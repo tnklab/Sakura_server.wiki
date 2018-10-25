@@ -1,7 +1,7 @@
 必要な機能や必要な知識をインプットします。
 
 
-#### クライアントPCのセットアップ方法について
+### クライアントPCのセットアップ方法について
 1. 認証用の鍵を生成してください。  
 `$ ssh-keygen  `  
 `Generating public/private rsa key pair.`  
@@ -12,9 +12,11 @@
 `Your identification has been saved in /home/Username/.ssh/id_rsa.  `    
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `    
   
-2. 公開鍵をコピーする。  
-`cat id_rsa.pub`  
-表示されるのでそれすべてをコピーしましょう。
+2. パーミッションの設定を行う。  
+`chmod 700 ~/.ssh/`  
+sshフォルダーは所有者権限以外のセクションを0にする。
+
+
 
 3. configファイルの作成  
 リモートサーバーの接続する際の設定ファイルを書き込みましょう。  
@@ -24,12 +26,13 @@ configファイルをテキストエディタで編集し、sshフォルダに�
 　`User 『ホスト先のUser名』`  
 　`IdentityFile 『秘密鍵のPATH指定』`  
   
-#### SSHの設定 ～サーバー編～
-1. authorized_keysの作成を行い、クライアントでコピーした公開鍵を張り付ける。
-`mkdir .ssh`  
-`  `  
-2. SSHサーバー設定を行う。
-``
+### SSHの設定 （応用編）
+####パスワード入力をなしにする。 
+1. authorized.keyを作成する。
+
+2. シェルファイルでSSHアクセスの自動化を行う。
+
+
 
 以上
 
