@@ -31,9 +31,8 @@ sshフォルダーは所有者権限以外のセクションを0にする。
 `#RSAAuthentication yes`  
 `#PubkeyAuthentication yes`  
 `#AuthorizedKeysFile     .ssh/authorized_keys`  
-
 ※vimはテキストエディタです。使えない人は他のエディタを使ってください。  
-4. configファイルの作成  
+4. configファイルの作成   
 リモートサーバーの接続する際の設定ファイルを書き込みましょう。  
 configファイルをテキストエディタで編集し、sshフォルダに保存しましょう。  
 `Host 【接続名】`  
