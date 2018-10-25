@@ -1,5 +1,5 @@
 必要な機能や必要な知識をインプットします。
-
+## クライアントPCでリモート操作する場合
 ### クライアントPCのセットアップ方法について
 1. 認証用の鍵を生成してください。  
 `$ ssh-keygen  `  
@@ -9,8 +9,13 @@
 `Enter passphrase (empty for no passphrase): ` ← Enter   
 `Enter same passphrase again: ` ←  Enter  
 `Your identification has been saved in /home/Username/.ssh/id_rsa.  `    
-`Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `    
-  
+`Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `   
+   
+2. 公開鍵をサーバーに送る。  
+`scp ~./.ssh/id_rsa.pub 『リモート名』@『サーバーアドレス』 `  
+公開鍵をサーバーに送る。  
+
+### サーバー側の設定を行う。 
 2. サーバーの鍵設定を行う。 　　   
 `chmod 700 ~/.ssh/`  
 sshフォルダーは所有者権限以外のセクションを0にする。  
