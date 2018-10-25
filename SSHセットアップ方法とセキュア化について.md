@@ -12,7 +12,7 @@
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `   
    
 2. 公開鍵をサーバーに送る。  
-`scp ~./.ssh/id_rsa.pub 『リモート名』@『サーバーアドレス』 `  
+`scp ~./.ssh/id_rsa.pub 『リモート名』@『サーバーアドレス』:~/.ssh/ `  
 公開鍵をサーバーに送る。  
 
 ### サーバー側の設定を行う。 
