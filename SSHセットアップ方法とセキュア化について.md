@@ -11,21 +11,21 @@
 `Your identification has been saved in /home/Username/.ssh/id_rsa.  `    
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `    
   
-2. サーバーの鍵設定を行う。  
-`chmod 700 ~/.ssh/`  
-sshフォルダーは所有者権限以外のセクションを0にする。
-
-`cat id_rsa.pub >> authorized_keys`
-`chmod 600 authorized_keys`
-`rm id_rsa.pub`
-実行する鍵ではないので、600番のアクセス権に設定を行う。
+2. サーバーの鍵設定を行う。 　　 
+`chmod 700 ~/.ssh/`  　　
+sshフォルダーは所有者権限以外のセクションを0にする。　　
+　　
+　`cat id_rsa.pub >> authorized_keys`　　
+　`chmod 600 authorized_keys`　　
+　`rm id_rsa.pub`　　
+実行する鍵ではないので、600番のアクセス権に設定を行う。　　
 
 
 
 3. configファイルの作成  
 リモートサーバーの接続する際の設定ファイルを書き込みましょう。  
 configファイルをテキストエディタで編集し、sshフォルダに保存しましょう。  
-`Host 【接続名】`  
+　`Host 【接続名】`  
 　`Hostname 『ホスト先のIPアドレス』`  
 　`User 『ホスト先のUser名』`  
 　`IdentityFile 『秘密鍵のPATH指定』`  
