@@ -12,18 +12,17 @@
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `   
    
 2. 公開鍵をサーバーに送る。  
-`scp ~./.ssh/id_rsa.pub 『リモート名』@『サーバーアドレス』:~/.ssh/ `  
-公開鍵をサーバーに送る。  
+`scp ~./.ssh/id_rsa.pub 『リモート名』@『サーバーアドレス』:~/.ssh/ `    
+公開鍵をサーバーに送る。   
 
-### サーバー側の設定を行う。 
-1. 隠しフォルダの作成とsshのアクセス権変更    
+### サーバー側の設定を行う。  
+1. 隠しフォルダの作成とsshのアクセス権変更  
 `mkdir ~/.ssh/`  
-`chmod 700 ~/.ssh/`    
+`chmod 700 ~/.ssh/`  
 sshフォルダーは所有者権限以外のセクションを0にする。   
-　　
-2.認証キーの作成と認証キーのアクセス権変更
+2.認証キーの作成と認証キーのアクセス権変更  
 　`cat id_rsa.pub >> authorized_keys`  
-　`chmod 600 authorized_keys`　  
+　`chmod 600 authorized_keys`   
 　`rm id_rsa.pub`　  
 実行する鍵ではないので、600番のアクセス権に設定を行う。  
 
