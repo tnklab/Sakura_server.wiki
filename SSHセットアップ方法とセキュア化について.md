@@ -18,7 +18,7 @@
 `mkdir ~/.ssh/`  
 `chmod 700 ~/.ssh/`  
 sshフォルダーは所有者権限以外のセクションを0にする。  
-2.認証キーの作成と認証キーのアクセス権変更  
+2. 認証キーの作成と認証キーのアクセス権変更  
 　`cat id_rsa.pub >> authorized_keys`  
 　`chmod 600 authorized_keys`   
 　`rm id_rsa.pub`　  
