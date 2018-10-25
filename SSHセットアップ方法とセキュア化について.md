@@ -10,7 +10,6 @@
 `Enter same passphrase again: ` ←  Enter  
 `Your identification has been saved in /home/Username/.ssh/id_rsa.  `    
 `Your public key has been saved in /home/Username/.ssh/id_rsa.pub.  `   
-   
 2. 公開鍵をサーバーに送る。  
 `scp ~./.ssh/id_rsa.pub 『リモート名』@『サーバーアドレス』:~/.ssh/ `    
 公開鍵をサーバーに送る。  
@@ -18,7 +17,7 @@
 1. 隠しフォルダの作成とsshのアクセス権変更  
 `mkdir ~/.ssh/`  
 `chmod 700 ~/.ssh/`  
-sshフォルダーは所有者権限以外のセクションを0にする。   
+sshフォルダーは所有者権限以外のセクションを0にする。  
 2.認証キーの作成と認証キーのアクセス権変更  
 　`cat id_rsa.pub >> authorized_keys`  
 　`chmod 600 authorized_keys`   
