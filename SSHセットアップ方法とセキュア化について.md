@@ -40,15 +40,13 @@ configファイルをテキストエディタで編集し、sshフォルダに�
 `User 『ホスト先のUser名』`  
 `IdentityFile 『秘密鍵のPATH指定』`  
   
-### SSHの設定 （応用編）
+### SSHの設定 （応用編）  
 #### パスワード入力をなしにする。  
-1. authorized.keyを作成する。  
+1. authorized.keyを作成する。   
 
 2. シェルファイルでSSHアクセスの自動化を行う。  
 
-
-
-以上
+以上  
 
 参考：[ssh-keygenの作成方法 -Linuxコマンド](https://webkaru.net/linux/ssh-keygen-command/)  
 参考：[sshサーバーの設定 -AdminWeb](https://webkaru.net/linux/ssh-keygen-command/)  
